@@ -5,14 +5,14 @@ Graded examination: **project work** (module handbook). You work in a group of 2
 
 This folder (`project/`) is updated during the semester; changes are listed here and announced in Moodle.
 
-**Changes:** 2026-12-15: first version (topics A, C, D, F, G-L).
+**Changes:** 2026-12-15 (2): students without a group form groups among themselves (no assignment by the lecturer). · 2026-12-15: first version (topics A, C, D, F, G-L).
 
 ## Timeline
 
 | When | What |
 |---|---|
 | Session 10, 2026-12-15 | Topics announced; guidelines, topic pool and proposal task (geo9022) in the folder project/ of the course repository |
-| by Sunday 2026-12-20, 23:59 | Group (2 or 3 students) and topic chosen in Moodle; students without a group are assigned to one |
+| by Sunday 2026-12-20, 23:59 | Group (2 or 3 students) and topic chosen in Moodle. Students who have no group by then form groups among themselves; existing groups take in new members only if they agree. |
 | Session 11, 2027-01-05, 23:59 | Half-page proposal due (one per group, not graded); feedback within the week |
 | Session 13, 2027-01-19 | Project clinic (questions, debugging, map design) |
 | Session 14, 2027-01-26 | Interim presentations, 5 min per group, with peer feedback (not graded) |
@@ -145,7 +145,7 @@ Optional: Drone images (multispectral or thermal orthomosaics); OGC web services
 
 **Ideas:** Drone vs Sentinel-2 on the same fields (resample the drone image to 10 m and compare); two dates (spring and summer) and the crops that change; your home region or a region in your home country; drought year vs wet year.
 
-*Note:* The drone orthomosaics are large; use a clipped area (ask in the forum for a ready clip).
+*Note:* The drone orthomosaics are large; use a clipped area (ask the lecturer for a ready clip).
 
 ### G. Free topic (needs approval)
 
@@ -265,7 +265,7 @@ Optional: SQL and PostGIS (course server, QGIS DB Manager); Vector analysis (buf
 
 **Ideas:** Fine dust on New Year's Eve; water levels of the Rhine and its tributaries; temperature in town vs countryside.
 
-*Note:* Session 13 (2027-01-19) comes late. Start collecting data in early January; ask in the forum or the clinic for help with the API. For groups who like coding.
+*Note:* Session 13 (2027-01-19) comes late. Start collecting data in early January; ask in the clinic for help with the API. For groups who like coding.
 
 ### L. Drinking water and climate stations
 
