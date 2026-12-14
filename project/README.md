@@ -5,15 +5,15 @@ Graded examination: **project work** (module handbook). You work in a group of 2
 
 This folder (`project/`) is updated during the semester; changes are listed here and announced in Moodle.
 
-**Changes:** 2026-12-15 (3): proposal due Monday 2027-01-04, 23:59 (before session 11). · 2026-12-15 (2): students without a group form groups among themselves (no assignment by the lecturer). · 2026-12-15: first version (topics A, C, D, F, G-L).
+**Changes:** 2026-12-15 (4): topic choice open until the proposal deadline (I and J by 2026-12-20); feedback on the proposal in class on 2027-01-05. · 2026-12-15 (3): proposal due Monday 2027-01-04, 23:59 (before session 11). · 2026-12-15 (2): students without a group form groups among themselves (no assignment by the lecturer). · 2026-12-15: first version (topics A, C, D, F, G-L).
 
 ## Timeline
 
 | When | What |
 |---|---|
 | Session 10, 2026-12-15 | Topics announced; guidelines, topic pool and proposal task (geo9022) in the folder project/ of the course repository |
-| by Sunday 2026-12-20, 23:59 | Group (2 or 3 students) and topic chosen in Moodle. Students who have no group by then form groups among themselves; existing groups take in new members only if they agree. |
-| Monday 2027-01-04, 23:59 (before session 11) | Half-page proposal due (one per group, not graded); feedback within the week |
+| From 2026-12-15 | Your Moodle group (2 or 3 students) is your project group. One member chooses the topic in Moodle (Project topic CHOICE), as early as possible; topics I and J by Sunday 2026-12-20. Students without a group form groups among themselves; existing groups take in new members only if they agree. |
+| Monday 2027-01-04, 23:59 (before session 11) | Half-page proposal due (Word form geo9022, one upload per group, not graded); feedback in class on 2027-01-05 |
 | Session 13, 2027-01-19 | Project clinic (questions, debugging, map design) |
 | Session 14, 2027-01-26 | Interim presentations, 5 min per group, with peer feedback (not graded) |
 | Exam period (date to be announced) | Submission: project folder and a short video (method and results); this is graded |
